@@ -1,0 +1,4 @@
+2.5: Proof sketches / intuitions provided — see cipher_utils.py comments.
+2.6: Citations included in source files where theoretical tools are used.
+2.7: Claims supported empirically via WSR & BLEU metrics.
+2.8: All experimental code required to reproduce results is included.
